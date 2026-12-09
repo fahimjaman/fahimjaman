@@ -5,7 +5,7 @@ Department of Civil, Environmental, and Transportation Engineering, Morgan State
 
 I research how to make transportation systems safer, more equitable, and more data-driven. I work with Dr. Young-Jae Lee, completed my M.Eng. in Transportation Engineering in Fall 2026, and hold a 4.00/4.00 GPA in both graduate programs.
 
-**Website:** [fahimjaman.github.io](https://fahimjaman.github.io) · **CV:** [PDF](https://fahimjaman.github.io/Fahim_Jaman_CV.pdf) · **Email:** [fajam1@morgan.edu](mailto:fajam1@morgan.edu)
+**Website:** [fahimjaman.github.io](https://fahimjaman.github.io) · **Resume:** [PDF](https://fahimjaman.github.io/Fahim_Jaman_CV.pdf) · **Email:** [fajam1@morgan.edu](mailto:fajam1@morgan.edu)
 
 ## Research interests
 
