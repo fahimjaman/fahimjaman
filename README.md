@@ -5,7 +5,7 @@ Department of Civil, Environmental, and Transportation Engineering, Morgan State
 
 I research how to make transportation systems safer, more equitable, and more data-driven. I work with Dr. Young-Jae Lee, completed my M.Eng. in Transportation Engineering in Fall 2026, and hold a 4.00/4.00 GPA in both graduate programs.
 
-**Website:** [fahimjaman.github.io](https://fahimjaman.github.io) · **Resume:** [PDF](https://fahimjaman.github.io/Fahim_Jaman_CV.pdf) · **Email:** [fajam1@morgan.edu](mailto:fajam1@morgan.edu)
+**Website:** [fahimjaman.github.io](https://fahimjaman.github.io) · **Resume:** [PDF](https://fahimjaman.github.io/Fahim_Jaman_Resume.pdf) · **Email:** [fajam1@morgan.edu](mailto:fajam1@morgan.edu)
 
 ## Research interests
 
@@ -46,4 +46,4 @@ C++ · MATLAB · Python · ArcGIS Pro · IBM SPSS & Amos (SEM) · AutoCAD · ETA
 
 ## Elsewhere
 
-[Google Scholar](https://scholar.google.com/citations?user=lpplKBoAAAAJ&hl=en) · [ResearchGate](https://www.researchgate.net/profile/Fahim-Jaman) · [ORCID](https://orcid.org/0000-0003-4024-2592) · [LinkedIn](https://www.linkedin.com/in/fahimjamanfj/) · [Academia](https://morgan.academia.edu/FahimJaman) · [WordPress site](https://fahimjamanphd.wordpress.com/) · [Google Site](https://sites.google.com/view/fahimjaman)
+[Google Scholar](https://scholar.google.com/citations?user=lpplKBoAAAAJ&hl=en) · [ResearchGate](https://www.researchgate.net/profile/Fahim-Jaman) · [ORCID](https://orcid.org/0000-0003-4024-2592) · [LinkedIn](https://www.linkedin.com/in/fjaman/) · [Academia](https://morgan.academia.edu/FahimJaman) · [WordPress site](https://fahimjamanphd.wordpress.com/) · [Google Site](https://sites.google.com/view/fahimjaman)
